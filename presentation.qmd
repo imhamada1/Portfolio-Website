@@ -1,0 +1,167 @@
+---
+title: "Marketing Analytics Portfolio Presentation"
+author: "Ian Hamada"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    chalkboard: true
+    preview-links: auto
+---
+
+## Ian Hamada Portfolio
+
+### Marketing Analytics | Digital Strategy | Product Strategy
+
+This presentation gives a short overview of my portfolio focus, selected projects, and career direction.
+
+---
+
+## About Me
+
+I am a Marketing Management student at California State Polytechnic University, Pomona.
+
+My interests include:
+
+- Marketing analytics
+- Digital strategy
+- Consulting
+- Product strategy
+- Creative brand development
+
+---
+
+## Career Direction
+
+My goal is to work in a role where I can combine:
+
+- Data analysis
+- Audience research
+- Marketing strategy
+- Business communication
+- Creative problem solving
+
+I am especially interested in using data to support clearer and more confident decision-making.
+
+---
+
+## Portfolio Focus
+
+This portfolio is designed for prospective employers, instructors, and professional connections.
+
+The main purpose is to show that I can:
+
+- Organize professional information clearly
+- Present projects in a polished format
+- Build a website using Quarto
+- Create a dashboard for business audiences
+- Communicate technical and strategic work
+
+---
+
+## Featured Project 1
+
+### Apple vs. Microsoft Financial Analysis
+
+This project compared Apple and Microsoft using financial data, KPIs, and market positioning.
+
+Key skills demonstrated:
+
+- Financial analysis
+- KPI comparison
+- Strategic interpretation
+- Team collaboration
+- Professional presentation
+
+---
+
+## Featured Project 2
+
+### Kruiz Product Strategy
+
+Kruiz was a UX research and product strategy project focused on a pet-first travel booking app.
+
+Key skills demonstrated:
+
+- Competitor analysis
+- Product feature strategy
+- User research
+- Brand-compliant presentation
+- Market positioning
+
+---
+
+## Featured Project 3
+
+### Restaurant365 Case Study
+
+Focused on solving financial and operational pain points through digital transformation.
+
+Key recommendations:
+
+- QuickBooks Advanced
+- Bill.com
+- Square POS
+- Phased implementation timeline
+
+---
+
+## Restaurant365 Impact
+
+Estimated impact:
+
+- $10,400 annual technology investment
+- 90% projected ROI
+- 50–70% reduction in administrative overhead
+
+---
+
+## Dashboard Skill
+
+The dashboard page demonstrates how marketing performance can be summarized for an audience.
+
+The dashboard includes:
+
+- Impressions
+- Clicks
+- Conversions
+- Click-through rate
+- Cost per conversion
+- Channel comparison
+
+---
+
+## Google Analytics Skill
+
+Google Analytics is important because it helps organizations understand how people find and use a website.
+
+It can help answer questions such as:
+
+- Where are visitors coming from?
+- Which pages are most useful?
+- How long do visitors stay?
+- Which marketing channels drive traffic?
+- What content should be improved?
+
+---
+
+## Strengths
+
+My strongest professional strengths include:
+
+- Communication
+- Creative problem solving
+- Project management
+- Marketing strategy
+- Competitor analysis
+- Consulting
+- Data visualization
+- Audience-focused storytelling
+
+---
+
+## Closing
+
+This portfolio represents my current growth in marketing, analytics, digital strategy, and professional communication.
+
+Thank you for viewing my work.

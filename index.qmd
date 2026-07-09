@@ -1,0 +1,74 @@
+---
+title: "Home"
+---
+
+::: {.hero}
+![](images/profile.jpg)
+
+<div>
+
+# Ian Hamada
+
+<p class="tagline">Marketing Management Student | Data Analytics | Marketing Strategy | Creative Problem Solving</p>
+
+I am a Marketing Management student at California State Polytechnic University, Pomona, with interests in marketing analytics, digital strategy, consulting, and product strategy. I enjoy using data, research, and creative thinking to understand audiences and support better business decisions.
+
+</div>
+:::
+
+# Personal Statement
+
+I am interested in building a career at the intersection of marketing, analytics, and strategy. My experience has helped me develop a balance of communication, research, project management, and creative problem-solving skills.
+
+Through my coursework, leadership experience, and project work, I have practiced turning information into clear recommendations. I am especially interested in roles where I can analyze markets, understand customer behavior, create useful visualizations, and communicate insights to different audiences.
+
+# Education
+
+::: {.info-card}
+### California State Polytechnic University, Pomona
+
+**B.A. in Marketing Management**  
+Expected Graduation: **December 2026**
+
+Relevant coursework includes Principles of Marketing Management, Applied Business Communication, Principles of Macroeconomics, Principles of Microeconomics, and The Legal Environment of Business and its Transactions.
+:::
+
+# Skills
+
+::: {.card-grid}
+
+::: {.info-card}
+### Marketing Strategy
+
+I have experience with market research, competitor analysis, brand positioning, content strategy, and audience-focused communication.
+:::
+
+::: {.info-card}
+### Data Analytics
+
+I have practiced data wrangling, data visualization, dashboards, financial comparison, and translating findings into strategic recommendations.
+:::
+
+::: {.info-card}
+### Project Management
+
+I have coordinated schedules, managed deliverables, supported teams, and helped organize projects across professional, academic, and creative settings.
+:::
+
+::: {.info-card}
+### Creative Production
+
+Through HERITAGE MUSIC, I have worked on brand identity, creative direction, audience engagement, and content experiences across music and visual arts.
+:::
+
+:::
+
+# Career Objective
+
+My career objective is to grow into a marketing analytics, digital marketing, consulting, or product strategy role where I can combine data analysis, communication, and creative strategy. I want to help organizations better understand their audiences, improve decision-making, and communicate value clearly.
+
+# Contact
+
+- **Email:** ian.hamada727@gmail.com  
+- **LinkedIn:** [linkedin.com/in/ian-hamada](https://www.linkedin.com/in/ian-hamada/)  
+- **GitHub:** [github.com/imhamada1](https://github.com/imhamada1)

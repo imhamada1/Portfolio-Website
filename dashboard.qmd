@@ -1,0 +1,181 @@
+---
+title: "Marketing Analytics Dashboard"
+format:
+  dashboard:
+    theme: flatly
+    orientation: rows
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r}
+library(tidyverse)
+library(plotly)
+library(DT)
+library(scales)
+
+campaign_data <- tibble(
+  channel = c("Instagram", "TikTok", "LinkedIn", "Email", "Google Ads", "YouTube"),
+  impressions = c(185000, 240000, 95000, 72000, 160000, 125000),
+  clicks = c(12800, 18600, 5100, 6200, 9400, 7100),
+  conversions = c(640, 930, 410, 560, 720, 480),
+  spend = c(4200, 5100, 2800, 1200, 6200, 3900)
+)
+
+campaign_data <- campaign_data |>
+  mutate(
+    ctr = clicks / impressions,
+    conversion_rate = conversions / clicks,
+    cost_per_conversion = spend / conversions,
+    roi_score = conversions / spend
+  )
+
+total_impressions <- sum(campaign_data$impressions)
+total_clicks <- sum(campaign_data$clicks)
+total_conversions <- sum(campaign_data$conversions)
+avg_cpc <- mean(campaign_data$cost_per_conversion)
+```
+
+# Overview
+
+## Row
+
+```{r}
+#| content: valuebox
+#| title: "Total Impressions"
+#| icon: eye
+#| color: primary
+
+list(
+  value = comma(total_impressions)
+)
+```
+
+```{r}
+#| content: valuebox
+#| title: "Total Clicks"
+#| icon: cursor
+#| color: info
+
+list(
+  value = comma(total_clicks)
+)
+```
+
+```{r}
+#| content: valuebox
+#| title: "Conversions"
+#| icon: graph-up-arrow
+#| color: success
+
+list(
+  value = comma(total_conversions)
+)
+```
+
+```{r}
+#| content: valuebox
+#| title: "Avg. Cost per Conversion"
+#| icon: cash-stack
+#| color: warning
+
+list(
+  value = dollar(round(avg_cpc, 2))
+)
+```
+
+## Row
+
+```{r}
+#| title: "Conversions by Marketing Channel"
+
+p1 <- campaign_data |>
+  ggplot(aes(
+    x = reorder(channel, conversions),
+    y = conversions,
+    text = paste(
+      "Channel:", channel,
+      "<br>Conversions:", comma(conversions),
+      "<br>Spend:", dollar(spend),
+      "<br>Cost per Conversion:", dollar(round(cost_per_conversion, 2))
+    )
+  )) +
+  geom_col() +
+  coord_flip() +
+  labs(
+    x = "Marketing Channel",
+    y = "Conversions"
+  ) +
+  theme_minimal()
+
+ggplotly(p1, tooltip = "text")
+```
+
+```{r}
+#| title: "Click-Through Rate by Channel"
+
+p2 <- campaign_data |>
+  ggplot(aes(
+    x = reorder(channel, ctr),
+    y = ctr,
+    text = paste(
+      "Channel:", channel,
+      "<br>CTR:", percent(ctr, accuracy = 0.1),
+      "<br>Clicks:", comma(clicks),
+      "<br>Impressions:", comma(impressions)
+    )
+  )) +
+  geom_col() +
+  coord_flip() +
+  scale_y_continuous(labels = percent) +
+  labs(
+    x = "Marketing Channel",
+    y = "Click-Through Rate"
+  ) +
+  theme_minimal()
+
+ggplotly(p2, tooltip = "text")
+```
+
+# Performance Table
+
+```{r}
+#| title: "Campaign Performance Summary"
+
+campaign_data |>
+  mutate(
+    impressions = comma(impressions),
+    clicks = comma(clicks),
+    conversions = comma(conversions),
+    spend = dollar(spend),
+    ctr = percent(ctr, accuracy = 0.1),
+    conversion_rate = percent(conversion_rate, accuracy = 0.1),
+    cost_per_conversion = dollar(round(cost_per_conversion, 2)),
+    roi_score = round(roi_score, 3)
+  ) |>
+  select(
+    channel,
+    impressions,
+    clicks,
+    conversions,
+    spend,
+    ctr,
+    conversion_rate,
+    cost_per_conversion,
+    roi_score
+  ) |>
+  DT::datatable(
+    options = list(pageLength = 6),
+    rownames = FALSE
+  )
+```
+
+# Audience Note
+
+This dashboard is designed for a marketing or business audience that wants a quick view of campaign performance across digital channels.
+
+The dashboard highlights impressions, clicks, conversions, cost per conversion, click-through rate, and campaign efficiency. These metrics help compare which channels are creating the most audience engagement and which channels are converting most efficiently.
+
+The data used here is sample portfolio data created to demonstrate dashboard design, marketing analytics, and audience-focused reporting.

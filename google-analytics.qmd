@@ -1,0 +1,76 @@
+---
+title: "Google Analytics"
+---
+
+Google Analytics is a tool that helps website owners understand how people find, use, and interact with a website. For a professional portfolio, this matters because it gives insight into audience behavior instead of relying only on assumptions.
+
+# Why Google Analytics Matters
+
+A portfolio website is not only a place to display work. It is also a communication tool. Google Analytics can help answer questions such as:
+
+- How many people visit the website?
+- Which pages do visitors view the most?
+- How long do visitors stay on the site?
+- What devices do visitors use?
+- Which traffic sources bring people to the website?
+- Are visitors coming from LinkedIn, GitHub, search, or direct links?
+
+This information can help improve the website over time.
+
+# Audience and Website Performance
+
+The target audience for this portfolio includes prospective employers, instructors, classmates, and professional connections. If I share my portfolio through LinkedIn, resumes, applications, or networking conversations, Google Analytics can help me understand which pages receive the most attention.
+
+For example, if the Projects page receives more visits than the Dashboard page, I may want to make the Projects page even stronger. If visitors leave quickly from a page, I may need to improve the layout, writing, or navigation.
+
+# Useful Metrics
+
+Important Google Analytics metrics for a portfolio website include:
+
+::: {.card-grid}
+
+::: {.info-card}
+### Users
+
+The number of people who visit the website.
+:::
+
+::: {.info-card}
+### Page Views
+
+The number of times pages are viewed.
+:::
+
+::: {.info-card}
+### Traffic Source
+
+Where visitors come from, such as LinkedIn, GitHub, search, or direct links.
+:::
+
+::: {.info-card}
+### Engagement
+
+How long visitors stay and how they interact with the site.
+:::
+
+:::
+
+# How I Would Use Google Analytics
+
+I would use Google Analytics to evaluate whether my portfolio is reaching the right audience and whether visitors are engaging with the most important pages.
+
+For example, I would want to know if visitors are clicking from LinkedIn to my website, viewing my project page, and spending time on my dashboard or presentation. These signals would help me understand whether the website is supporting my professional goals.
+
+# Portfolio Improvement Plan
+
+Based on Google Analytics data, I could improve the website by:
+
+- Updating the homepage if visitors leave too quickly.
+- Improving project descriptions if the Projects page receives attention.
+- Adding stronger visuals if dashboard engagement is low.
+- Adjusting links on LinkedIn or GitHub if traffic sources are weak.
+- Testing different wording for career objectives and project summaries.
+
+# Summary
+
+Google Analytics supports a professional portfolio by helping measure whether the website is reaching and engaging its intended audience. For my portfolio, it would help me make better decisions about content, navigation, and how I present my skills to prospective employers.

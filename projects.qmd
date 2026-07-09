@@ -1,0 +1,90 @@
+---
+title: "Projects"
+---
+
+This page highlights projects that show my interests in marketing analytics, product strategy, consulting, business analysis, and digital strategy. These projects reflect my ability to research a problem, organize information, analyze data, and communicate recommendations clearly.
+
+::: {.note-box}
+My portfolio is focused on marketing analytics, business strategy, and product-focused problem solving. The projects below combine data, research, communication, and strategic recommendations.
+:::
+
+# Featured Projects
+
+::: {.project-card}
+### Comparative Financial Analysis: Apple vs. Microsoft
+
+<span class="badge">Data Analysis</span>
+<span class="badge">Financial Analysis</span>
+<span class="badge">Business Strategy</span>
+<span class="badge">Presentation</span>
+
+For this project, I worked on a financial comparison of Apple and Microsoft. The goal was to evaluate both companies using key performance indicators, market positioning, and financial data. I helped collect, validate, and analyze financial information so the team could compare each company’s competitive strengths.
+
+The final deliverable was a detailed report and presentation that translated financial data into clear strategic insights. This project helped me strengthen my skills in financial analysis, teamwork, professional reporting, and public speaking.
+
+**Skills demonstrated:** financial analysis, KPI comparison, strategic thinking, teamwork, professional communication.
+:::
+
+::: {.project-card}
+### Kruiz: UX Research and Product Strategy
+
+<span class="badge">UX Research</span>
+<span class="badge">Product Strategy</span>
+<span class="badge">Competitor Analysis</span>
+<span class="badge">Brand Presentation</span>
+
+Kruiz was a product strategy project focused on a pet-first travel booking app. I conducted competitor analysis across multiple platforms to better understand Kruiz’s market positioning and opportunities for differentiation.
+
+The project included product feature strategy for smart notifications and an expanded pet-friendly map. I also contributed to app prototypes and brand-compliant presentations for a midpoint deliverable aligned with the Kruiz brand direction.
+
+**Skills demonstrated:** competitor analysis, user research, product strategy, presentation design, market positioning.
+:::
+
+::: {.project-card}
+### Restaurant365 Case Study Competition
+
+<span class="badge">Consulting</span>
+<span class="badge">Digital Transformation</span>
+<span class="badge">Operations</span>
+<span class="badge">ROI Analysis</span>
+
+For the Restaurant365 Case Study Competition, I worked on diagnosing financial and operational pain points, including delayed invoicing, manual cash handling, and inaccurate inventory tracking. The project focused on recommending practical technology solutions that could improve business operations.
+
+The final recommendation included a phased implementation plan using QuickBooks Advanced, Bill.com, and Square POS. The proposed annual technology investment was estimated at $10,400, with a projected ROI of 90%, faster financial reporting, and a 50–70% reduction in administrative overhead.
+
+**Skills demonstrated:** consulting, financial problem solving, digital transformation, ROI communication, operational analysis.
+:::
+
+::: {.project-card}
+### Vocs AI Marketing Internship
+
+<span class="badge">Digital Marketing</span>
+<span class="badge">AI Technology</span>
+<span class="badge">Content Strategy</span>
+<span class="badge">Market Research</span>
+
+At Vocs AI, I supported the development and execution of AI-driven marketing strategies to strengthen brand visibility across digital platforms. My work included short-form video content, graphics, blog articles, product feature communication, and user success story content.
+
+I also conducted market research and trend analysis to identify opportunities within the AI and music technology industries. This experience helped connect my interests in marketing, technology, music, and audience engagement.
+
+**Skills demonstrated:** digital marketing, content creation, AI product communication, trend analysis, brand visibility.
+:::
+
+# Creative Brand Experience
+
+::: {.project-card}
+### HERITAGE MUSIC: Brand and Creative Direction
+
+<span class="badge">Brand Identity</span>
+<span class="badge">Creative Direction</span>
+<span class="badge">Project Management</span>
+<span class="badge">Audience Engagement</span>
+
+As co-founder and producer of HERITAGE MUSIC, I help manage a multi-genre music and visual arts collective. My responsibilities include developing brand identity, coordinating creative direction, collaborating with artists, and supporting marketing strategies.
+
+This experience has helped me understand how branding, content, and audience experience work together. It also connects directly to my interest in marketing strategy and creative business development.
+:::
+
+# Portfolio Takeaway
+
+Across these projects, my strongest interests are marketing analytics, product strategy, consulting, and creative brand development. I enjoy projects where I can combine research, data, communication, and design to create useful recommendations.

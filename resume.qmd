@@ -1,0 +1,115 @@
+---
+title: "Résumé"
+---
+
+::: {.note-box}
+This page provides a downloadable version of my résumé along with a brief overview of my education, experience, projects, and skills.
+:::
+
+## Download Résumé
+
+[Download my résumé as a PDF](resume/Ian-Hamada-Resume.pdf)
+
+## Résumé Preview
+
+<iframe src="resume/Ian-Hamada-Resume.pdf" width="100%" height="800px" style="border: 1px solid #dce5f2; border-radius: 12px;"></iframe>
+
+# Contact
+
+**Ian Hamada**  
+Email: [ian.hamada727@gmail.com](mailto:ian.hamada727@gmail.com)  
+LinkedIn: [linkedin.com/in/ian-hamada](https://www.linkedin.com/in/ian-hamada/)  
+GitHub: [github.com/imhamada1](https://github.com/imhamada1)
+
+# Education
+
+::: {.info-card}
+### California State Polytechnic University, Pomona
+
+**B.A. in Marketing Management**  
+Expected Graduation: **December 2026**
+
+Relevant coursework includes Principles of Marketing Management, Applied Business Communication, Principles of Macroeconomics, Principles of Microeconomics, and The Legal Environment of Business and its Transactions.
+:::
+
+# Professional & Leadership Experience
+
+::: {.project-card}
+### Rose Hills Company — Visitation  
+**May 2023 – Present**
+
+- Coordinate visitation schedules and manage logistical details for families.
+- Provide compassionate support and guidance during sensitive times.
+- Ensure arrangements meet the unique needs of each family.
+- Maintain high standards of professionalism and empathy in all interactions.
+:::
+
+::: {.project-card}
+### Alpha Kappa Psi, Chi Epsilon Chapter — Mentor & Pi Class Scheduler  
+**November 2024 – Present**
+
+- Provide one-on-one mentorship to incoming members.
+- Support professional development, networking, and time management.
+- Help incoming members with personal and academic growth through regular check-ins.
+- Participate in career-focused fraternity events.
+:::
+
+::: {.project-card}
+### HERITAGE MUSIC — Co-Founder & Producer  
+**August 2022 – Present**
+
+- Founded and manage a multi-genre music and visual arts collective.
+- Develop and maintain brand identity across platforms and media.
+- Oversee creative direction, project management, and marketing strategies.
+- Collaborate with artists to create audience-focused content.
+:::
+
+::: {.project-card}
+### Vocs AI — Marketing Intern  
+**August 2025 – November 2025**
+
+- Supported AI-driven marketing strategies to strengthen brand visibility.
+- Created short-form video content, graphics, and blog articles.
+- Conducted market research and trend analysis in the AI and music technology industries.
+:::
+
+# Projects
+
+::: {.project-card}
+### Comparative Financial Analysis: Apple vs. Microsoft
+
+- Conducted a financial comparison of Apple and Microsoft using KPIs and market positioning.
+- Collected, validated, and analyzed financial data.
+- Collaborated on a detailed report and presentation.
+- Translated financial data into clear strategic insights.
+:::
+
+::: {.project-card}
+### Kruiz — UX Research & Product Strategy
+
+- Conducted competitor analysis across 8+ platforms.
+- Developed product feature strategy for smart notifications and a pet-friendly map.
+- Built app prototypes and brand-compliant presentations.
+:::
+
+::: {.project-card}
+### Restaurant365 Case Study Competition
+
+- Diagnosed financial pain points, including delayed invoicing and inaccurate inventory tracking.
+- Proposed a digital transformation plan using QuickBooks Advanced, Bill.com, and Square POS.
+- Projected a $10,400 annual technology investment with an estimated 90% ROI.
+:::
+
+# Skills
+
+<span class="badge">Communication</span>
+<span class="badge">Creative Problem Solving</span>
+<span class="badge">Project Management</span>
+<span class="badge">Competitor Analysis</span>
+<span class="badge">Marketing Strategy</span>
+<span class="badge">Consulting</span>
+<span class="badge">Project Planning</span>
+<span class="badge">UI Design</span>
+<span class="badge">Audio Engineering</span>
+<span class="badge">Audio Design</span>
+<span class="badge">Microsoft Office</span>
